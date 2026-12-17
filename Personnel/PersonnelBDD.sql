@@ -9,7 +9,7 @@ CREATE TABLE ROLE (
 CREATE TABLE LIGUE (
     id_ligue INT PRIMARY KEY AUTO_INCREMENT,
     nom_ligue VARCHAR(50),
-    id_employe INT
+    id_employe INT NOT NULL
 );
 
 CREATE TABLE EMPLOYE (
