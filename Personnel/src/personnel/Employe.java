@@ -138,6 +138,7 @@ public class Employe implements Serializable, Comparable<Employe>
 	}
 
 	private static void verifierDates(LocalDate arrivee, LocalDate depart)
+	  throws DateIncoherente
 	{
 		if (arrivee != null && depart != null && depart.isBefore(arrivee))
 			throw new DateIncoherente();
